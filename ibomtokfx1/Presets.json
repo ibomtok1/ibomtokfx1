@@ -1,0 +1,69 @@
+{
+  "disclaimer": "Original suggested starting points based on publicly described controls, NOT extracted VoxPaint factory presets.",
+  "presets": [
+    {
+      "name": "Hook Reverse Swell",
+      "effect": "Backverb",
+      "length_beats": 4,
+      "size": 0.7,
+      "tone": 0.55,
+      "width": 0.8
+    },
+    {
+      "name": "Fast Trap Stutter",
+      "effect": "StutterVox",
+      "repeats": 8,
+      "rate": "1/16",
+      "fade_in": 0.2,
+      "pan": 0.0
+    },
+    {
+      "name": "End-Line Throw",
+      "effect": "ThrowVox",
+      "delay_beats": 1,
+      "feedback": 0.38,
+      "wet": 0.8
+    },
+    {
+      "name": "Dark Adlib",
+      "effect": "DeepVox",
+      "semitones": -12,
+      "wet": 0.35
+    },
+    {
+      "name": "High Hook Layer",
+      "effect": "HighVox",
+      "semitones": 12,
+      "wet": 0.3
+    },
+    {
+      "name": "Beat Chop",
+      "effect": "Chop",
+      "rate": "1/8",
+      "depth": 1
+    },
+    {
+      "name": "Grit",
+      "effect": "Dirt",
+      "drive": 4,
+      "wet": 0.5
+    },
+    {
+      "name": "Telephone",
+      "effect": "Phone",
+      "highpass_hz": 400,
+      "lowpass_hz": 3500
+    },
+    {
+      "name": "Wide Chorus",
+      "effect": "Doubler",
+      "delay_ms": 20,
+      "width": 0.75
+    },
+    {
+      "name": "Drop Stop",
+      "effect": "Tape Stop",
+      "duration_beats": 1
+    }
+  ]
+}

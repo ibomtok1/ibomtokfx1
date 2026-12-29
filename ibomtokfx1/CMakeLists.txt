@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.22)
+project(iBomTokFX VERSION 0.1.0)
+set(CMAKE_CXX_STANDARD 17)
+add_subdirectory(JUCE)
+juce_add_plugin(iBomTokFX COMPANY_NAME "Independent" BUNDLE_ID "com.independent.vocalbrush" PLUGIN_MANUFACTURER_CODE Indp PLUGIN_CODE Ibt1 FORMATS VST3 AU IS_SYNTH FALSE NEEDS_MIDI_INPUT FALSE NEEDS_MIDI_OUTPUT FALSE IS_MIDI_EFFECT FALSE EDITOR_WANTS_KEYBOARD_FOCUS FALSE COPY_PLUGIN_AFTER_BUILD FALSE PRODUCT_NAME "iBomTok FX")
+target_sources(iBomTokFX PRIVATE Source/PluginProcessor.cpp)
+target_link_libraries(iBomTokFX PRIVATE juce::juce_audio_utils juce::juce_audio_processors juce::juce_dsp)
+target_compile_definitions(iBomTokFX PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0)
